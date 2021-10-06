@@ -2,7 +2,7 @@
 
 ## [Funcionalidades-ps1-bash](Funcionalidades-ps1-bash)
 
-## [instalando ps1 bash](instalando ps1 bash)
+## [instalando ps1 bash](instalando-ps1-bash)
 
 
 
